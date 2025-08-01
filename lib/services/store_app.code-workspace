@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../../store_app"
+		},
+		{
+			"path": "../../../store_app_backend_api"
+		},
+		{
+			"path": "../../../store_app_web"
+		},
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../Online_voting_backend"
+		}
+	],
+	"settings": {}
+}
